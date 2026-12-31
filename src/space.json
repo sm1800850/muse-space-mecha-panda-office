@@ -1,0 +1,13 @@
+{
+  "description": "机甲熊猫瓜皮的办公室空间，用来查看各部门员工状态、派活和跟踪任务进度。",
+  "entry": "client/dist/index.html",
+  "name": "机甲熊猫办公室",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "mecha-panda-office",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}

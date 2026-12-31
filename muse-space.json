@@ -1,0 +1,11 @@
+{
+  "spec": "1",
+  "name": "机甲熊猫办公室",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": ["机甲熊猫", "任务看板", "派活", "办公室"],
+  "summary": "机甲熊猫坐镇总调度，给七个部门派活、看状态。",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "sources": []
+}
